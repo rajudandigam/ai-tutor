@@ -1,0 +1,28 @@
+{
+  "name": "ai-tutor",
+  "version": "1.0.0",
+  "description": "Multi-agent AI tutoring system with pedagogical decision tracing",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "vitest run tests/e2e",
+    "demo": "MOCK_TOOLS=true tsx src/index.ts",
+    "validate": "npm run typecheck && npm run test"
+  },
+  "keywords": ["ai", "tutoring", "education", "multi-agent"],
+  "license": "MIT",
+  "dependencies": {
+    "agent-inspect": "^1.5.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.77.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.agent-inspect/
+coverage/
+.DS_Store
+*.log
+
+# Cursor-local files (do not publish)
+.cursor/
+GUIDE_DRIVEN_PROJECT_SKILL.md
